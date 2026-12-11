@@ -1,0 +1,5 @@
+SKU,Product_Name,Stock_On_Hand,Reorder_Level
+SKU-001,Wireless Mouse,20,10
+SKU-002,Mechanical Keyboard,15,6
+SKU-003,USB-C Hub,25,10
+SKU-004,Laptop Stand,6,5
