@@ -3,6 +3,11 @@
 An end-to-end e-commerce and retail reporting automation pipeline that merges messy multi-channel sales exports (**Shopify** and **Amazon**), removes duplicate orders, reconciles stock against an inventory master file, flags low-stock SKUs, and builds an interactive Excel dashboard with one-click refresh.
 
 ---
+## License
+
+This project is licensed under the MIT License. See the LICENSE file for details.
+
+---
 
 ## Key Features
 - **Automated Data Cleaning (`Python/consolidate.py`)**: Standardizes inconsistent headers, trims whitespace, normalizes SKUs to uppercase, parses currency strings (`$`), and removes duplicate orders across channels.
@@ -63,6 +68,11 @@ Drop updated sales or stock CSVs into raw_exports/.
 Open Excel/SalesInventoryDashboard.xlsm and click Enable Content.
 
 Click Refresh & Update on the Dashboard tab (or run CreateDashboard via Alt + F8) to refresh Power Query tables, KPI cards, charts, and the inline status slicer.
+
+
+## Dashboard Preview
+
+![Dashboard](image.png)
 
 
 Author
