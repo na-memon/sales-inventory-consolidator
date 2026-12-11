@@ -1,5 +1,11 @@
 # Multi-File Sales & Inventory Consolidator (Python + Excel Power Query + VBA Dashboard)
 
+![Python](https://img.shields.io/badge/Python-3.10+-blue)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-orange)
+![Excel](https://img.shields.io/badge/Excel-Dashboard-green)
+![Power Query](https://img.shields.io/badge/Power%20Query-ETL-yellow)
+![License](https://img.shields.io/badge/License-MIT-brightgreen)
+
 An end-to-end e-commerce and retail reporting automation pipeline that merges messy multi-channel sales exports (**Shopify** and **Amazon**), removes duplicate orders, reconciles stock against an inventory master file, flags low-stock SKUs, and builds an interactive Excel dashboard with one-click refresh.
 
 ---
